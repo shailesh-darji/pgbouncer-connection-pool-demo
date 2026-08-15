@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="99cfa38b-25da-472d-96c4-fc00429669e3" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="15" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.8258125226673965" />
+      <entry key="MS500" value="5.822489337062404" />
+      <entry key="S2" value="14.975198048844023" />
+      <entry key="S5" value="20.077539720985648" />
+      <entry key="S10" value="22.34990221936899" />
+      <entry key="S30" value="24.145618606857287" />
+      <entry key="S60" value="25.211467556106772" />
+      <entry key="M2" value="28.505787693482823" />
+      <entry key="M5" value="48.283077572257284" />
+      <entry key="M10" value="78.39848258904351" />
+      <entry key="M15" value="98.9688826970104" />
+      <entry key="M30" value="136.89654057346985" />
+      <entry key="H1" value="178.3087987140337" />
+      <entry key="H2" value="216.89815143200025" />
+      <entry key="H4" value="245.46452530514912" />
+      <entry key="D1" value="276.71030429498177" />
+      <entry key="W1" value="282.9345938667198" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.7867469173659252" />
+      <entry key="MS500" value="5.799847254875282" />
+      <entry key="S2" value="14.96009954447499" />
+      <entry key="S5" value="20.069242180110635" />
+      <entry key="S10" value="22.345239896293037" />
+      <entry key="S30" value="24.143925706744295" />
+      <entry key="S60" value="25.21057174621916" />
+      <entry key="M2" value="28.505263726948527" />
+      <entry key="M5" value="48.282695300147694" />
+      <entry key="M10" value="78.39815081482361" />
+      <entry key="M15" value="98.96859237935564" />
+      <entry key="M30" value="136.89632256019524" />
+      <entry key="H1" value="178.30863480510405" />
+      <entry key="H2" value="216.89803547188677" />
+      <entry key="H4" value="245.46445259059203" />
+      <entry key="D1" value="276.71028921606074" />
+      <entry key="W1" value="282.93459162420413" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3Hw5ELecXXVgwsN7FA7jdKlXcj3" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "Spring Boot.ConnectionPoolDemoApplication (1).executor": "Run",
+    "Spring Boot.ConnectionPoolDemoApplication.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/shailesh/IdeaProjects/pgbouncer-connection-pool-demo",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "/home/shailesh/IdeaProjects/pgbouncer-connection-pool-demo/app/src/Main.java"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.ConnectionPoolDemoApplication">
+    <configuration name="ConnectionPoolDemoApplication (1)" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="connection-pool-demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="src.java.com.demo.connectionpool.ConnectionPoolDemoApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="src.java.com.demo.connectionpool.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ConnectionPoolDemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="connection-pool-demo" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.demo.connectionpool.ConnectionPoolDemoApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.ConnectionPoolDemoApplication (1)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="99cfa38b-25da-472d-96c4-fc00429669e3" name="Changes" comment="" />
+      <created>1786766177612</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1786766177612</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/postgres/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/app/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>

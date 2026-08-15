@@ -1,0 +1,25 @@
+server:
+  port: ${SERVER_PORT:8080}
+
+spring:
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/demo}
+    username: ${DB_USERNAME:demo}
+    password: ${DB_PASSWORD:demo}
+    hikari:
+      maximum-pool-size: ${HIKARI_MAX_POOL_SIZE:10}
+      minimum-idle: ${HIKARI_MIN_IDLE:0}
+      connection-timeout: 2000
+      validation-timeout: 1000
+      idle-timeout: 30000
+      max-lifetime: 300000
+      pool-name: demo-hikari-pool
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,metrics
+  endpoint:
+    health:
+      show-details: always
